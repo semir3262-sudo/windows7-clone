@@ -1,37 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Windows 7 Clone</title>
-    <style>
-        body {
-            background-color: #f3f3f3;
-            font-family: Arial, sans-serif;
-            color: #333;
-        }
-        .start-menu {
-            background-color: #1a73e8;
-            padding: 10px;
-            color: white;
-            width: 200px;
-            position: absolute;
-            bottom: 0;
-            left: 0;
-        }
-        .taskbar {
-            background: #333;
-            height: 40px;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
 </head>
 <body>
-    <h1>Welcome to Windows 7 Clone</h1>
-    <div class="start-menu">
-        <h2>Start Menu</h2>
-        <p>Access your applications here.</p>
+    <div id="bootScreen">
+        <h1>Windows 7 Clone Boot Screen</h1>
     </div>
-    <div class="taskbar"></div>
+    <div id="desktop">
+        <h2>Welcome to Windows 7 Clone</h2>
+        <div id="taskbar">
+            <button id="startMenu">Start</button>
+            <div id="openWindows"></div>
+        </div>
+        <div id="apps">
+            <button onclick="openCalculator()">Calculator</button>
+            <button onclick="openNotepad()">Notepad</button>
+            <button onclick="openPaint()">Paint</button>
+            <button onclick="openExplorer()">File Explorer</button>
+            <button onclick="openSnakeGame()">Snake Game</button>
+            <button onclick="openMinesweeper()">Minesweeper</button>
+            <button onclick="open2048()">2048 Game</button>
+        </div>
+    </div>
+    <div id="modal"></div>
+    <script>
+        function openCalculator() { alert('Calculator opened!'); }
+        function openNotepad() { alert('Notepad opened!'); }
+        function openPaint() { alert('Paint opened!'); }
+        function openExplorer() { alert('File Explorer opened!'); }
+        function openSnakeGame() { alert('Snake Game opened!'); }
+        function openMinesweeper() { alert('Minesweeper opened!'); }
+        function open2048() { alert('2048 Game opened!'); }
+    </script>
 </body>
 </html>
